@@ -1,8 +1,4 @@
 <p align="center">
-  <img alt="A pink slip issued by Grok Bot: 50 job titles, each stamped AUTOMATED" src="assets/banner.png" width="100%">
-</p>
-
-<p align="center">
   <b>50 jobs. One Grok Bot each. One prompt to hire it.</b><br>
   Find your job, send one line to your Grok Bot, and it sets itself up: the routines, the approvals, and a clear list of what still needs a human.
 </p>
