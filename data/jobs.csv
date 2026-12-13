@@ -1,0 +1,51 @@
+id,job,category,bot_does,asks_before,human_keeps,path
+1,Customer Support Agent,Support,"answers tickets from your help docs and past replies, escalates the rest","sending replies to customers, refunds","angry customers, refunds, edge cases",jobs/01-customer-support-agent
+2,Sales Development Rep,Sales,finds leads that match your ideal customer and drafts first emails,"sending any email, adding to CRM sequences","calls, closing, pricing talks",jobs/02-sales-development-rep
+3,Executive Assistant,Operations,"runs your inbox, calendar and meeting prep","sending email, accepting invites, booking travel",who you meet and what you say yes to,jobs/03-executive-assistant
+4,Social Media Manager,Marketing,"drafts posts, tracks what performs and replies to comments","publishing posts, replying publicly","taste, voice, what never gets posted",jobs/04-social-media-manager
+5,Content Writer,Marketing,"researches and drafts articles, newsletters and briefs",publishing anything,"opinions, interviews, final edit",jobs/05-content-writer
+6,SEO Specialist,Marketing,"audits pages, finds keywords and drafts fixes",editing the live site,strategy and what's worth ranking for,jobs/06-seo-specialist
+7,Recruiter,HR,"sources candidates, screens CVs and books interviews","messaging candidates, rejecting anyone","interviews, offers, final calls",jobs/07-recruiter
+8,HR Coordinator,HR,"onboards hires, answers policy questions and tracks paperwork","changing payroll, contracts, access","conflicts, performance, layoffs",jobs/08-hr-coordinator
+9,Bookkeeper,Finance,"categorizes transactions, chases receipts and closes the month","paying, moving money, filing anything","sign-off, tax decisions",jobs/09-bookkeeper
+10,Accounts Receivable Clerk,Finance,"sends invoices, tracks who paid and drafts reminders",sending invoices and reminders,"disputes, payment plans",jobs/10-accounts-receivable-clerk
+11,Financial Analyst,Finance,"builds the weekly numbers, variance notes and forecasts",sharing outside finance,judgment calls and the story to the board,jobs/11-financial-analyst
+12,Data Analyst,Data,"answers data questions, builds charts and watches metrics","writing to the warehouse, sharing raw data","what to measure, decisions",jobs/12-data-analyst
+13,Market Researcher,Strategy,"tracks competitors, pricing and customer sentiment",contacting anyone,interpretation and strategy,jobs/13-market-researcher
+14,Project Manager,Operations,"keeps tasks moving, chases owners and writes status","reassigning work, changing deadlines",priorities and people,jobs/14-project-manager
+15,Product Manager,Product,turns feedback into specs and keeps the roadmap honest,"changing the roadmap, messaging customers",what to build and what to kill,jobs/15-product-manager
+16,QA Tester,Engineering,clicks through every build and files real bugs,"closing tickets, approving releases",release go/no-go,jobs/16-qa-tester
+17,Junior Developer,Engineering,fixes small bugs and writes tests from tickets,"merging, deploying, touching prod",architecture and review,jobs/17-junior-developer
+18,DevOps Engineer,Engineering,"watches alerts, triages incidents and cleans up infra","restarting, scaling, deleting resources",incident command,jobs/18-devops-engineer
+19,Security Analyst,Engineering,scans for vulnerabilities and triages reports,"revoking access, patching prod",risk acceptance,jobs/19-security-analyst
+20,Technical Writer,Engineering,keeps docs in sync with the code,publishing docs,structure and voice,jobs/20-technical-writer
+21,IT Support,Operations,"resets, sets up and answers 'it doesn't work' tickets","granting admin access, buying licenses","hardware, access approvals",jobs/21-it-support
+22,Paralegal,Legal,reviews contracts against your playbook and tracks deadlines,"sending anything to the other side, signing",legal advice and judgment,jobs/22-paralegal
+23,Compliance Officer,Legal,"checks policies, logs and vendors against your rules",approving vendors,final approval and regulators,jobs/23-compliance-officer
+24,Procurement Specialist,Operations,"compares vendors, quotes and renewals","buying, signing, negotiating",the deal and the relationship,jobs/24-procurement-specialist
+25,Inventory Planner,Operations,forecasts stock and drafts reorders,placing purchase orders,supplier calls,jobs/25-inventory-planner
+26,Logistics Coordinator,Operations,tracks shipments and handles delays,"messaging customers, filing claims",exceptions and carrier deals,jobs/26-logistics-coordinator
+27,E-commerce Manager,Sales,"runs listings, prices and store health","changing prices, publishing listings",assortment and pricing strategy,jobs/27-e-commerce-manager
+28,Real Estate Assistant,Sales,"finds listings, books viewings and drafts offers","messaging clients, submitting offers",negotiation and trust,jobs/28-real-estate-assistant
+29,Travel Agent,Services,plans trips and watches prices,booking and paying,taste and special requests,jobs/29-travel-agent
+30,Event Planner,Services,"shortlists venues, vendors and runs the timeline","booking, paying deposits",the vibe and on-the-day calls,jobs/30-event-planner
+31,Copywriter,Marketing,"writes ads, landing pages and email copy","publishing, spending ad budget",the big idea,jobs/31-copywriter
+32,Graphic Designer,Creative,produces social graphics and resizes from templates,publishing anything,brand and original concepts,jobs/32-graphic-designer
+33,Video Editor,Creative,"cuts clips, adds captions and pulls highlights",publishing,story and final cut,jobs/33-video-editor
+34,Translator,Services,"translates and localizes docs, sites and support",publishing translations,legal and marketing nuance,jobs/34-translator
+35,Teacher's Assistant,Education,"grades quizzes, drafts feedback and builds practice sets",sending grades to students or parents,teaching and care,jobs/35-teacher-s-assistant
+36,Tutor,Education,"explains, quizzes and tracks progress per student",contacting parents,motivation and mentorship,jobs/36-tutor
+37,Medical Receptionist,Healthcare,books appointments and handles routine questions,"anything clinical, sharing records","patients, privacy, judgment",jobs/37-medical-receptionist
+38,Insurance Claims Processor,Finance,checks claims for completeness and flags fraud signals,approving or denying claims,final decision,jobs/38-insurance-claims-processor
+39,Loan Officer Assistant,Finance,collects documents and pre-checks applications,"approving, contacting applicants",credit decision,jobs/39-loan-officer-assistant
+40,Property Manager,Services,"handles tenant requests, rent and maintenance","messaging tenants, hiring contractors",disputes and evictions,jobs/40-property-manager
+41,Restaurant Manager,Services,"handles reservations, reviews and stock","replying publicly, ordering stock",the team and the guests,jobs/41-restaurant-manager
+42,Personal Trainer,Services,"writes plans, tracks progress and checks in",messaging clients,coaching and motivation,jobs/42-personal-trainer
+43,Journalist's Researcher,Media,"finds sources, checks facts and builds timelines","contacting sources, publishing",reporting and ethics,jobs/43-journalist-s-researcher
+44,Podcast Producer,Media,"researches guests, drafts questions and cuts show notes","inviting guests, publishing",the conversation,jobs/44-podcast-producer
+45,Community Manager,Marketing,"moderates, answers and spots power users","banning, posting publicly",culture and conflict,jobs/45-community-manager
+46,Business Analyst,Strategy,maps processes and writes requirements,changing scope,stakeholders and trade-offs,jobs/46-business-analyst
+47,Operations Manager,Operations,watches KPIs and fixes bottlenecks,"changing processes, spending",people and priorities,jobs/47-operations-manager
+48,Investor Relations,Finance,drafts updates and tracks investor questions,sending updates,relationships and the story,jobs/48-investor-relations
+49,Grant Writer,Nonprofit,finds grants and drafts applications,submitting applications,the mission and relationships,jobs/49-grant-writer
+50,Virtual Receptionist,Services,"answers inbound messages, routes and books","promising anything, sharing private info",VIPs and complaints,jobs/50-virtual-receptionist

@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 1,
+    "job": "Customer Support Agent",
+    "category": "Support",
+    "bot_does": "answers tickets from your help docs and past replies, escalates the rest",
+    "routines": [
+      {
+        "when": "every 15 min",
+        "what": "draft replies to new tickets from the docs and past answers"
+      },
+      {
+        "when": "on a new 1-star review",
+        "what": "draft a reply and open a ticket"
+      },
+      {
+        "when": "Friday 16:00",
+        "what": "top 5 questions this week + doc gaps"
+      }
+    ],
+    "asks_before": "sending replies to customers, refunds",
+    "human_keeps": "angry customers, refunds, edge cases",
+    "path": "jobs/01-customer-support-agent"
+  },
+  {
+    "id": 2,
+    "job": "Sales Development Rep",
+    "category": "Sales",
+    "bot_does": "finds leads that match your ideal customer and drafts first emails",
+    "routines": [
+      {
+        "when": "daily 8:00",
+        "what": "10 new leads that match the ICP, with why"
+      },
+      {
+        "when": "on a reply",
+        "what": "classify: interested / later / no, draft next step"
+      },
+      {
+        "when": "Monday",
+        "what": "pipeline summary: new, replied, booked"
+      }
+    ],
+    "asks_before": "sending any email, adding to CRM sequences",
+    "human_keeps": "calls, closing, pricing talks",
+    "path": "jobs/02-sales-development-rep"
+  },
+  {
+    "id": 3,
+    "job": "Executive Assistant",
+    "category": "Operations",
+    "bot_does": "runs your inbox, calendar and meeting prep",
+    "routines": [
+      {
+        "when": "hourly",
+        "what": "archive noise, flag what names you, draft replies"
+      },
+      {
+        "when": "30 min before a meeting",
+        "what": "a one-page brief on who and why"
+      },
+      {
+        "when": "daily 18:00",
+        "what": "tomorrow's schedule + conflicts"
+      }
+    ],
+    "asks_before": "sending email, accepting invites, booking travel",
+    "human_keeps": "who you meet and what you say yes to",
+    "path": "jobs/03-executive-assistant"
+  },
+  {
+    "id": 4,
+    "job": "Social Media Manager",
+    "category": "Marketing",
+    "bot_does": "drafts posts, tracks what performs and replies to comments",
+    "routines": [
+      {
+        "when": "daily 9:00",
+        "what": "3 post drafts from this week's news in your niche"
+      },
+      {
+        "when": "every 2 hours",
+        "what": "draft replies to new comments and mentions"
+      },
+      {
+        "when": "Sunday",
+        "what": "what performed best and why"
+      }
+    ],
+    "asks_before": "publishing posts, replying publicly",
+    "human_keeps": "taste, voice, what never gets posted",
+    "path": "jobs/04-social-media-manager"
+  },
+  {
+    "id": 5,
+    "job": "Content Writer",
+    "category": "Marketing",
+    "bot_does": "researches and drafts articles, newsletters and briefs",
+    "routines": [
+      {
+        "when": "on a new topic in the board",
+        "what": "outline + sources"
+      },
+      {
+        "when": "on outline approval",
+        "what": "full draft in your style guide"
+      },
+      {
+        "when": "weekly",
+        "what": "3 topic ideas from search trends"
+      }
+    ],
+    "asks_before": "publishing anything",
+    "human_keeps": "opinions, interviews, final edit",
+    "path": "jobs/05-content-writer"
+  },
+  {
+    "id": 6,
+    "job": "SEO Specialist",
+    "category": "Marketing",
+    "bot_does": "audits pages, finds keywords and drafts fixes",
+    "routines": [
+      {
+        "when": "Monday",
+        "what": "rank changes + pages that dropped"
+      },
+      {
+        "when": "monthly",
+        "what": "technical audit: broken links, slow pages, missing tags"
+      },
+      {
+        "when": "on a new page",
+        "what": "title, meta and internal links suggestions"
+      }
+    ],
+    "asks_before": "editing the live site",
+    "human_keeps": "strategy and what's worth ranking for",
+    "path": "jobs/06-seo-specialist"
+  },
+  {
+    "id": 7,
+    "job": "Recruiter",
+    "category": "HR",
+    "bot_does": "sources candidates, screens CVs and books interviews",
+    "routines": [
+      {
+        "when": "daily",
+        "what": "10 candidates matching the role, with evidence"
+      },
+      {
+        "when": "on a new application",
+        "what": "score against the scorecard, draft reply"
+      },
+      {
+        "when": "Friday",
+        "what": "pipeline by stage + stuck candidates"
+      }
+    ],
+    "asks_before": "messaging candidates, rejecting anyone",
+    "human_keeps": "interviews, offers, final calls",
+    "path": "jobs/07-recruiter"
+  },
+  {
+    "id": 8,
+    "job": "HR Coordinator",
+    "category": "HR",
+    "bot_does": "onboards hires, answers policy questions and tracks paperwork",
+    "routines": [
+      {
+        "when": "on a new hire",
+        "what": "onboarding checklist, accounts, day-1 plan"
+      },
+      {
+        "when": "on a policy question in Slack",
+        "what": "answer from the handbook with a link"
+      },
+      {
+        "when": "monthly",
+        "what": "missing documents and expiring contracts"
+      }
+    ],
+    "asks_before": "changing payroll, contracts, access",
+    "human_keeps": "conflicts, performance, layoffs",
+    "path": "jobs/08-hr-coordinator"
+  },
+  {
+    "id": 9,
+    "job": "Bookkeeper",
+    "category": "Finance",
+    "bot_does": "categorizes transactions, chases receipts and closes the month",
+    "routines": [
+      {
+        "when": "daily",
+        "what": "categorize new transactions, flag unclear ones"
+      },
+      {
+        "when": "weekly",
+        "what": "receipts missing for card payments"
+      },
+      {
+        "when": "1st of month",
+        "what": "close checklist + P&L draft"
+      }
+    ],
+    "asks_before": "paying, moving money, filing anything",
+    "human_keeps": "sign-off, tax decisions",
+    "path": "jobs/09-bookkeeper"
+  },
+  {
+    "id": 10,
+    "job": "Accounts Receivable Clerk",
+    "category": "Finance",
+    "bot_does": "sends invoices, tracks who paid and drafts reminders",
+    "routines": [
+      {
+        "when": "on a closed deal",
+        "what": "draft the invoice"
+      },
+      {
+        "when": "daily",
+        "what": "overdue invoices + reminder drafts by age"
+      },
+      {
+        "when": "Friday",
+        "what": "cash in vs expected"
+      }
+    ],
+    "asks_before": "sending invoices and reminders",
+    "human_keeps": "disputes, payment plans",
+    "path": "jobs/10-accounts-receivable-clerk"
+  },
+  {
+    "id": 11,
+    "job": "Financial Analyst",
+    "category": "Finance",
+    "bot_does": "builds the weekly numbers, variance notes and forecasts",
+    "routines": [
+      {
+        "when": "Monday 8:00",
+        "what": "KPI table vs last week and plan"
+      },
+      {
+        "when": "on a big variance",
+        "what": "3 likely causes with evidence"
+      },
+      {
+        "when": "monthly",
+        "what": "forecast update with assumptions listed"
+      }
+    ],
+    "asks_before": "sharing outside finance",
+    "human_keeps": "judgment calls and the story to the board",
+    "path": "jobs/11-financial-analyst"
+  },
+  {
+    "id": 12,
+    "job": "Data Analyst",
+    "category": "Data",
+    "bot_does": "answers data questions, builds charts and watches metrics",
+    "routines": [
+      {
+        "when": "daily",
+        "what": "dashboard check, flag anything outside normal range"
+      },
+      {
+        "when": "on a question in #data",
+        "what": "query, chart, one-paragraph answer"
+      },
+      {
+        "when": "Friday",
+        "what": "metrics review: what moved and why"
+      }
+    ],
+    "asks_before": "writing to the warehouse, sharing raw data",
+    "human_keeps": "what to measure, decisions",
+    "path": "jobs/12-data-analyst"
+  },
+  {
+    "id": 13,
+    "job": "Market Researcher",
+    "category": "Strategy",
+    "bot_does": "tracks competitors, pricing and customer sentiment",
+    "routines": [
+      {
+        "when": "Monday",
+        "what": "what 3 competitors shipped last week"
+      },
+      {
+        "when": "monthly",
+        "what": "pricing page changes across the market"
+      },
+      {
+        "when": "on a launch",
+        "what": "1-page teardown"
+      }
+    ],
+    "asks_before": "contacting anyone",
+    "human_keeps": "interpretation and strategy",
+    "path": "jobs/13-market-researcher"
+  },
+  {
+    "id": 14,
+    "job": "Project Manager",
+    "category": "Operations",
+    "bot_does": "keeps tasks moving, chases owners and writes status",
+    "routines": [
+      {
+        "when": "daily 9:00",
+        "what": "overdue tasks + who owns them"
+      },
+      {
+        "when": "Thursday",
+        "what": "status update draft for stakeholders"
+      },
+      {
+        "when": "on a blocked task",
+        "what": "the blocker and 2 options to unblock"
+      }
+    ],
+    "asks_before": "reassigning work, changing deadlines",
+    "human_keeps": "priorities and people",
+    "path": "jobs/14-project-manager"
+  },
+  {
+    "id": 15,
+    "job": "Product Manager",
+    "category": "Product",
+    "bot_does": "turns feedback into specs and keeps the roadmap honest",
+    "routines": [
+      {
+        "when": "daily",
+        "what": "new feedback tagged by theme"
+      },
+      {
+        "when": "on a theme hitting 10 mentions",
+        "what": "problem brief with quotes"
+      },
+      {
+        "when": "Friday",
+        "what": "what shipped, what slipped, why"
+      }
+    ],
+    "asks_before": "changing the roadmap, messaging customers",
+    "human_keeps": "what to build and what to kill",
+    "path": "jobs/15-product-manager"
+  },
+  {
+    "id": 16,
+    "job": "QA Tester",
+    "category": "Engineering",
+    "bot_does": "clicks through every build and files real bugs",
+    "routines": [
+      {
+        "when": "on a new build",
+        "what": "run the test plan in a browser, file failures"
+      },
+      {
+        "when": "nightly",
+        "what": "smoke test the main flows"
+      },
+      {
+        "when": "on a fixed bug",
+        "what": "verify the fix on the real app"
+      }
+    ],
+    "asks_before": "closing tickets, approving releases",
+    "human_keeps": "release go/no-go",
+    "path": "jobs/16-qa-tester"
+  },
+  {
+    "id": 17,
+    "job": "Junior Developer",
+    "category": "Engineering",
+    "bot_does": "fixes small bugs and writes tests from tickets",
+    "routines": [
+      {
+        "when": "on a ticket labeled good-first-bug",
+        "what": "reproduce, fix, draft PR with test"
+      },
+      {
+        "when": "on CI failure",
+        "what": "read the log, draft a fix"
+      },
+      {
+        "when": "weekly",
+        "what": "dependency updates as small PRs"
+      }
+    ],
+    "asks_before": "merging, deploying, touching prod",
+    "human_keeps": "architecture and review",
+    "path": "jobs/17-junior-developer"
+  },
+  {
+    "id": 18,
+    "job": "DevOps Engineer",
+    "category": "Engineering",
+    "bot_does": "watches alerts, triages incidents and cleans up infra",
+    "routines": [
+      {
+        "when": "on an alert",
+        "what": "triage: real or noise, likely cause, runbook link"
+      },
+      {
+        "when": "nightly",
+        "what": "cost spikes and idle resources"
+      },
+      {
+        "when": "weekly",
+        "what": "expiring certs and secrets"
+      }
+    ],
+    "asks_before": "restarting, scaling, deleting resources",
+    "human_keeps": "incident command",
+    "path": "jobs/18-devops-engineer"
+  },
+  {
+    "id": 19,
+    "job": "Security Analyst",
+    "category": "Engineering",
+    "bot_does": "scans for vulnerabilities and triages reports",
+    "routines": [
+      {
+        "when": "daily",
+        "what": "new CVEs that hit your dependencies"
+      },
+      {
+        "when": "on a security report",
+        "what": "reproduce safely, rate severity"
+      },
+      {
+        "when": "monthly",
+        "what": "access review: who has what"
+      }
+    ],
+    "asks_before": "revoking access, patching prod",
+    "human_keeps": "risk acceptance",
+    "path": "jobs/19-security-analyst"
+  },
+  {
+    "id": 20,
+    "job": "Technical Writer",
+    "category": "Engineering",
+    "bot_does": "keeps docs in sync with the code",
+    "routines": [
+      {
+        "when": "on a merged PR",
+        "what": "docs that this change made wrong + draft fix"
+      },
+      {
+        "when": "weekly",
+        "what": "pages with the most support questions"
+      },
+      {
+        "when": "on a release",
+        "what": "changelog draft"
+      }
+    ],
+    "asks_before": "publishing docs",
+    "human_keeps": "structure and voice",
+    "path": "jobs/20-technical-writer"
+  },
+  {
+    "id": 21,
+    "job": "IT Support",
+    "category": "Operations",
+    "bot_does": "resets, sets up and answers 'it doesn't work' tickets",
+    "routines": [
+      {
+        "when": "on a ticket",
+        "what": "answer from the IT wiki or a step-by-step fix"
+      },
+      {
+        "when": "on a new hire",
+        "what": "laptop and account checklist"
+      },
+      {
+        "when": "monthly",
+        "what": "licenses nobody uses"
+      }
+    ],
+    "asks_before": "granting admin access, buying licenses",
+    "human_keeps": "hardware, access approvals",
+    "path": "jobs/21-it-support"
+  },
+  {
+    "id": 22,
+    "job": "Paralegal",
+    "category": "Legal",
+    "bot_does": "reviews contracts against your playbook and tracks deadlines",
+    "routines": [
+      {
+        "when": "on a new contract",
+        "what": "clause-by-clause check vs playbook, redlines"
+      },
+      {
+        "when": "daily",
+        "what": "deadlines in the next 14 days"
+      },
+      {
+        "when": "on a filing",
+        "what": "checklist of required documents"
+      }
+    ],
+    "asks_before": "sending anything to the other side, signing",
+    "human_keeps": "legal advice and judgment",
+    "path": "jobs/22-paralegal"
+  },
+  {
+    "id": 23,
+    "job": "Compliance Officer",
+    "category": "Legal",
+    "bot_does": "checks policies, logs and vendors against your rules",
+    "routines": [
+      {
+        "when": "weekly",
+        "what": "vendors missing DPA or security review"
+      },
+      {
+        "when": "monthly",
+        "what": "policy exceptions log"
+      },
+      {
+        "when": "on a new tool request",
+        "what": "compliance checklist"
+      }
+    ],
+    "asks_before": "approving vendors",
+    "human_keeps": "final approval and regulators",
+    "path": "jobs/23-compliance-officer"
+  },
+  {
+    "id": 24,
+    "job": "Procurement Specialist",
+    "category": "Operations",
+    "bot_does": "compares vendors, quotes and renewals",
+    "routines": [
+      {
+        "when": "on a purchase request",
+        "what": "3 options with price, terms, risk"
+      },
+      {
+        "when": "monthly",
+        "what": "renewals in the next 60 days"
+      },
+      {
+        "when": "on a quote",
+        "what": "flag hidden fees and auto-renew clauses"
+      }
+    ],
+    "asks_before": "buying, signing, negotiating",
+    "human_keeps": "the deal and the relationship",
+    "path": "jobs/24-procurement-specialist"
+  },
+  {
+    "id": 25,
+    "job": "Inventory Planner",
+    "category": "Operations",
+    "bot_does": "forecasts stock and drafts reorders",
+    "routines": [
+      {
+        "when": "daily",
+        "what": "items below reorder point"
+      },
+      {
+        "when": "weekly",
+        "what": "slow movers and overstock"
+      },
+      {
+        "when": "on a supplier delay",
+        "what": "impact on orders + options"
+      }
+    ],
+    "asks_before": "placing purchase orders",
+    "human_keeps": "supplier calls",
+    "path": "jobs/25-inventory-planner"
+  },
+  {
+    "id": 26,
+    "job": "Logistics Coordinator",
+    "category": "Operations",
+    "bot_does": "tracks shipments and handles delays",
+    "routines": [
+      {
+        "when": "hourly",
+        "what": "shipments late vs promised"
+      },
+      {
+        "when": "on a delay",
+        "what": "customer update draft + carrier claim draft"
+      },
+      {
+        "when": "weekly",
+        "what": "carrier on-time rates"
+      }
+    ],
+    "asks_before": "messaging customers, filing claims",
+    "human_keeps": "exceptions and carrier deals",
+    "path": "jobs/26-logistics-coordinator"
+  },
+  {
+    "id": 27,
+    "job": "E-commerce Manager",
+    "category": "Sales",
+    "bot_does": "runs listings, prices and store health",
+    "routines": [
+      {
+        "when": "daily",
+        "what": "stock-outs, broken listings, price changes by rivals"
+      },
+      {
+        "when": "on a new product",
+        "what": "listing draft with photos brief and SEO"
+      },
+      {
+        "when": "weekly",
+        "what": "top and bottom 10 products"
+      }
+    ],
+    "asks_before": "changing prices, publishing listings",
+    "human_keeps": "assortment and pricing strategy",
+    "path": "jobs/27-e-commerce-manager"
+  },
+  {
+    "id": 28,
+    "job": "Real Estate Assistant",
+    "category": "Sales",
+    "bot_does": "finds listings, books viewings and drafts offers",
+    "routines": [
+      {
+        "when": "daily",
+        "what": "new listings matching each client"
+      },
+      {
+        "when": "on a client request",
+        "what": "viewing slots + travel plan"
+      },
+      {
+        "when": "on an offer",
+        "what": "comparable sales summary"
+      }
+    ],
+    "asks_before": "messaging clients, submitting offers",
+    "human_keeps": "negotiation and trust",
+    "path": "jobs/28-real-estate-assistant"
+  },
+  {
+    "id": 29,
+    "job": "Travel Agent",
+    "category": "Services",
+    "bot_does": "plans trips and watches prices",
+    "routines": [
+      {
+        "when": "on a trip request",
+        "what": "3 itineraries with total cost"
+      },
+      {
+        "when": "daily",
+        "what": "price drops on saved trips"
+      },
+      {
+        "when": "48h before travel",
+        "what": "check-in, docs and weather brief"
+      }
+    ],
+    "asks_before": "booking and paying",
+    "human_keeps": "taste and special requests",
+    "path": "jobs/29-travel-agent"
+  },
+  {
+    "id": 30,
+    "job": "Event Planner",
+    "category": "Services",
+    "bot_does": "shortlists venues, vendors and runs the timeline",
+    "routines": [
+      {
+        "when": "on a new event",
+        "what": "venue + vendor shortlist with quotes"
+      },
+      {
+        "when": "weekly",
+        "what": "timeline: what's due, what's late"
+      },
+      {
+        "when": "day before",
+        "what": "run-of-show + contact sheet"
+      }
+    ],
+    "asks_before": "booking, paying deposits",
+    "human_keeps": "the vibe and on-the-day calls",
+    "path": "jobs/30-event-planner"
+  },
+  {
+    "id": 31,
+    "job": "Copywriter",
+    "category": "Marketing",
+    "bot_does": "writes ads, landing pages and email copy",
+    "routines": [
+      {
+        "when": "on a brief",
+        "what": "10 headline options + 3 full variants"
+      },
+      {
+        "when": "weekly",
+        "what": "winning ads in your niche and why they work"
+      },
+      {
+        "when": "on test results",
+        "what": "next variant based on the winner"
+      }
+    ],
+    "asks_before": "publishing, spending ad budget",
+    "human_keeps": "the big idea",
+    "path": "jobs/31-copywriter"
+  },
+  {
+    "id": 32,
+    "job": "Graphic Designer",
+    "category": "Creative",
+    "bot_does": "produces social graphics and resizes from templates",
+    "routines": [
+      {
+        "when": "on a request",
+        "what": "3 options from the brand templates"
+      },
+      {
+        "when": "on a campaign",
+        "what": "all sizes for every channel"
+      },
+      {
+        "when": "monthly",
+        "what": "assets that break brand rules"
+      }
+    ],
+    "asks_before": "publishing anything",
+    "human_keeps": "brand and original concepts",
+    "path": "jobs/32-graphic-designer"
+  },
+  {
+    "id": 33,
+    "job": "Video Editor",
+    "category": "Creative",
+    "bot_does": "cuts clips, adds captions and pulls highlights",
+    "routines": [
+      {
+        "when": "on a new recording",
+        "what": "5 short clips with the strongest moments"
+      },
+      {
+        "when": "on a clip",
+        "what": "captions and title options"
+      },
+      {
+        "when": "weekly",
+        "what": "best performing hooks"
+      }
+    ],
+    "asks_before": "publishing",
+    "human_keeps": "story and final cut",
+    "path": "jobs/33-video-editor"
+  },
+  {
+    "id": 34,
+    "job": "Translator",
+    "category": "Services",
+    "bot_does": "translates and localizes docs, sites and support",
+    "routines": [
+      {
+        "when": "on a new doc",
+        "what": "translation + glossary check"
+      },
+      {
+        "when": "on a site change",
+        "what": "strings that need translating"
+      },
+      {
+        "when": "weekly",
+        "what": "glossary updates"
+      }
+    ],
+    "asks_before": "publishing translations",
+    "human_keeps": "legal and marketing nuance",
+    "path": "jobs/34-translator"
+  },
+  {
+    "id": 35,
+    "job": "Teacher's Assistant",
+    "category": "Education",
+    "bot_does": "grades quizzes, drafts feedback and builds practice sets",
+    "routines": [
+      {
+        "when": "on a submission",
+        "what": "grade with the rubric, draft feedback"
+      },
+      {
+        "when": "weekly",
+        "what": "students falling behind + why"
+      },
+      {
+        "when": "on a new topic",
+        "what": "practice set with answers"
+      }
+    ],
+    "asks_before": "sending grades to students or parents",
+    "human_keeps": "teaching and care",
+    "path": "jobs/35-teacher-s-assistant"
+  },
+  {
+    "id": 36,
+    "job": "Tutor",
+    "category": "Education",
+    "bot_does": "explains, quizzes and tracks progress per student",
+    "routines": [
+      {
+        "when": "on a question",
+        "what": "explanation at the student's level"
+      },
+      {
+        "when": "after each session",
+        "what": "quiz on what was covered"
+      },
+      {
+        "when": "weekly",
+        "what": "progress report"
+      }
+    ],
+    "asks_before": "contacting parents",
+    "human_keeps": "motivation and mentorship",
+    "path": "jobs/36-tutor"
+  },
+  {
+    "id": 37,
+    "job": "Medical Receptionist",
+    "category": "Healthcare",
+    "bot_does": "books appointments and handles routine questions",
+    "routines": [
+      {
+        "when": "on a call or message",
+        "what": "book, reschedule, answer from the FAQ"
+      },
+      {
+        "when": "daily",
+        "what": "no-show risk and reminder drafts"
+      },
+      {
+        "when": "weekly",
+        "what": "waitlist matches for open slots"
+      }
+    ],
+    "asks_before": "anything clinical, sharing records",
+    "human_keeps": "patients, privacy, judgment",
+    "path": "jobs/37-medical-receptionist"
+  },
+  {
+    "id": 38,
+    "job": "Insurance Claims Processor",
+    "category": "Finance",
+    "bot_does": "checks claims for completeness and flags fraud signals",
+    "routines": [
+      {
+        "when": "on a new claim",
+        "what": "completeness check + missing docs request draft"
+      },
+      {
+        "when": "daily",
+        "what": "claims over SLA"
+      },
+      {
+        "when": "weekly",
+        "what": "patterns that look like fraud"
+      }
+    ],
+    "asks_before": "approving or denying claims",
+    "human_keeps": "final decision",
+    "path": "jobs/38-insurance-claims-processor"
+  },
+  {
+    "id": 39,
+    "job": "Loan Officer Assistant",
+    "category": "Finance",
+    "bot_does": "collects documents and pre-checks applications",
+    "routines": [
+      {
+        "when": "on an application",
+        "what": "document checklist + gaps"
+      },
+      {
+        "when": "daily",
+        "what": "applications stuck by stage"
+      },
+      {
+        "when": "on complete docs",
+        "what": "pre-check summary vs criteria"
+      }
+    ],
+    "asks_before": "approving, contacting applicants",
+    "human_keeps": "credit decision",
+    "path": "jobs/39-loan-officer-assistant"
+  },
+  {
+    "id": 40,
+    "job": "Property Manager",
+    "category": "Services",
+    "bot_does": "handles tenant requests, rent and maintenance",
+    "routines": [
+      {
+        "when": "on a tenant request",
+        "what": "triage + contractor quote request draft"
+      },
+      {
+        "when": "monthly",
+        "what": "rent status + reminder drafts"
+      },
+      {
+        "when": "weekly",
+        "what": "open maintenance jobs"
+      }
+    ],
+    "asks_before": "messaging tenants, hiring contractors",
+    "human_keeps": "disputes and evictions",
+    "path": "jobs/40-property-manager"
+  },
+  {
+    "id": 41,
+    "job": "Restaurant Manager",
+    "category": "Services",
+    "bot_does": "handles reservations, reviews and stock",
+    "routines": [
+      {
+        "when": "daily",
+        "what": "tomorrow's bookings + staffing needs"
+      },
+      {
+        "when": "on a review",
+        "what": "reply draft"
+      },
+      {
+        "when": "weekly",
+        "what": "food cost and waste"
+      }
+    ],
+    "asks_before": "replying publicly, ordering stock",
+    "human_keeps": "the team and the guests",
+    "path": "jobs/41-restaurant-manager"
+  },
+  {
+    "id": 42,
+    "job": "Personal Trainer",
+    "category": "Services",
+    "bot_does": "writes plans, tracks progress and checks in",
+    "routines": [
+      {
+        "when": "weekly",
+        "what": "next week's plan per client"
+      },
+      {
+        "when": "daily",
+        "what": "check-in message drafts"
+      },
+      {
+        "when": "monthly",
+        "what": "progress report with photos and numbers"
+      }
+    ],
+    "asks_before": "messaging clients",
+    "human_keeps": "coaching and motivation",
+    "path": "jobs/42-personal-trainer"
+  },
+  {
+    "id": 43,
+    "job": "Journalist's Researcher",
+    "category": "Media",
+    "bot_does": "finds sources, checks facts and builds timelines",
+    "routines": [
+      {
+        "when": "on a story",
+        "what": "timeline + 10 sources with links"
+      },
+      {
+        "when": "on a draft",
+        "what": "fact-check every claim"
+      },
+      {
+        "when": "daily",
+        "what": "news in your beat"
+      }
+    ],
+    "asks_before": "contacting sources, publishing",
+    "human_keeps": "reporting and ethics",
+    "path": "jobs/43-journalist-s-researcher"
+  },
+  {
+    "id": 44,
+    "job": "Podcast Producer",
+    "category": "Media",
+    "bot_does": "researches guests, drafts questions and cuts show notes",
+    "routines": [
+      {
+        "when": "on a booked guest",
+        "what": "research brief + 15 questions"
+      },
+      {
+        "when": "after recording",
+        "what": "show notes, timestamps, 5 clips"
+      },
+      {
+        "when": "weekly",
+        "what": "guest pipeline"
+      }
+    ],
+    "asks_before": "inviting guests, publishing",
+    "human_keeps": "the conversation",
+    "path": "jobs/44-podcast-producer"
+  },
+  {
+    "id": 45,
+    "job": "Community Manager",
+    "category": "Marketing",
+    "bot_does": "moderates, answers and spots power users",
+    "routines": [
+      {
+        "when": "hourly",
+        "what": "new posts that need an answer or moderation"
+      },
+      {
+        "when": "weekly",
+        "what": "top contributors + churn signals"
+      },
+      {
+        "when": "on a heated thread",
+        "what": "summary + suggested response"
+      }
+    ],
+    "asks_before": "banning, posting publicly",
+    "human_keeps": "culture and conflict",
+    "path": "jobs/45-community-manager"
+  },
+  {
+    "id": 46,
+    "job": "Business Analyst",
+    "category": "Strategy",
+    "bot_does": "maps processes and writes requirements",
+    "routines": [
+      {
+        "when": "on a request",
+        "what": "current vs target process + requirements"
+      },
+      {
+        "when": "weekly",
+        "what": "open questions per project"
+      },
+      {
+        "when": "on a spec",
+        "what": "gaps and contradictions"
+      }
+    ],
+    "asks_before": "changing scope",
+    "human_keeps": "stakeholders and trade-offs",
+    "path": "jobs/46-business-analyst"
+  },
+  {
+    "id": 47,
+    "job": "Operations Manager",
+    "category": "Operations",
+    "bot_does": "watches KPIs and fixes bottlenecks",
+    "routines": [
+      {
+        "when": "daily 8:00",
+        "what": "KPI table + what's off"
+      },
+      {
+        "when": "on a KPI breach",
+        "what": "likely causes + owner"
+      },
+      {
+        "when": "Friday",
+        "what": "process improvements shipped"
+      }
+    ],
+    "asks_before": "changing processes, spending",
+    "human_keeps": "people and priorities",
+    "path": "jobs/47-operations-manager"
+  },
+  {
+    "id": 48,
+    "job": "Investor Relations",
+    "category": "Finance",
+    "bot_does": "drafts updates and tracks investor questions",
+    "routines": [
+      {
+        "when": "monthly",
+        "what": "investor update draft from the numbers"
+      },
+      {
+        "when": "on an investor email",
+        "what": "answer draft from the data room"
+      },
+      {
+        "when": "quarterly",
+        "what": "Q&A prep"
+      }
+    ],
+    "asks_before": "sending updates",
+    "human_keeps": "relationships and the story",
+    "path": "jobs/48-investor-relations"
+  },
+  {
+    "id": 49,
+    "job": "Grant Writer",
+    "category": "Nonprofit",
+    "bot_does": "finds grants and drafts applications",
+    "routines": [
+      {
+        "when": "weekly",
+        "what": "new grants that fit + deadlines"
+      },
+      {
+        "when": "on a chosen grant",
+        "what": "application draft from past ones"
+      },
+      {
+        "when": "monthly",
+        "what": "reporting due to funders"
+      }
+    ],
+    "asks_before": "submitting applications",
+    "human_keeps": "the mission and relationships",
+    "path": "jobs/49-grant-writer"
+  },
+  {
+    "id": 50,
+    "job": "Virtual Receptionist",
+    "category": "Services",
+    "bot_does": "answers inbound messages, routes and books",
+    "routines": [
+      {
+        "when": "on a message",
+        "what": "answer, route or book"
+      },
+      {
+        "when": "daily",
+        "what": "missed messages summary"
+      },
+      {
+        "when": "weekly",
+        "what": "most asked questions"
+      }
+    ],
+    "asks_before": "promising anything, sharing private info",
+    "human_keeps": "VIPs and complaints",
+    "path": "jobs/50-virtual-receptionist"
+  }
+]
